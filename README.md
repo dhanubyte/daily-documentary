@@ -67,6 +67,7 @@ I'm learning to become a **full stack developer**.
 | 47 | C++ practise questions and Transmission media |
 | 48 | Top 10 skills in 20th centuary |
 | 49 | Adding new features in project |
+| 50 | App updates and neo browser completion |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
