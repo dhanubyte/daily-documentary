@@ -1,0 +1,109 @@
+### 30 November 2026 – Reminder System Development
+
+**Phase 4: Focus Mode and Reminders**
+
+- Developed task reminder settings with separate browser notification controls.
+- Added preset and custom reminder timings.
+- Added Email, SMS and combined delivery preferences.
+- Integrated reminder preferences with localStorage.
+- Implemented reminder time calculation.
+- Developed a browser notification checking function.
+- Added a 15-second reminder checking scheduler.
+- Implemented duplicate notification prevention.
+- Improved reminder form reset behavior.
+
+**Status:** Browser notification permission and actual delivery testing are pending.
+  Cpp Templates topic 
+  //Templates in c++
+#include <iostream>
+using namespace std;
+template <typename T>
+T add(T a, T b){
+    return a+b;
+}
+
+
+int main() {
+    // Write C++ code here
+ 
+    cout<<add(5,10) <<"\n";
+    cout<<add(2.1,3.1) <<"\n";
+    return 0;
+}
+//output
+15
+5.2
+#include<iostream>
+using namespace std;
+template <typename T>
+T squareArea(T a){
+    return a*a;
+}
+int main(){
+    cout<<"Area of square is: "<<squareArea(5)<<endl;
+    cout<<"Area of square is: "<<squareArea(2.2)<<endl;
+    return 0;
+}
+
+//Output
+Area of square is: 25
+Area of square is: 4.84
+
+#include<iostream>
+using namespace std;
+template <typename T>
+T square(T number){
+    return number*number;
+}
+int main(){
+    cout<<"The square of number is: "<<square(5)<<endl;
+    cout<<"The square of number is: "<<square(6.6)<<endl;
+}
+//output
+The square of number is: 25
+The square of number is: 43.56
+//Find the smallest among three numbers
+#include<iostream>
+using namespace std;
+template <typename T>
+T min(T a,T b,T c){
+    T m=a;
+    if (b<m) m=b;
+    if (c<m) m=c;
+    return m;
+}
+int main(){
+    cout<<"Smallest number is: "<< min(2,5,1)<<endl;
+    cout<<"Smallest number is: "<< min(2,8,9)<<endl;
+    return 0;
+}
+//output
+Smallest number is: 1
+Smallest number is: 2
+//Swapping of 2 numbers
+#include<iostream>
+using namespace std;
+
+template <typename T>
+void swapNumbers(T &a, T &b) {
+    T temp = a;
+    a = b;
+    b = temp;
+}
+
+int main() {
+    int a = 2, b = 5;
+
+    cout << "Before swapping: " << a << " " << b << endl;
+
+    swapNumbers(a, b);
+
+    cout << "After swapping: " << a << " " << b << endl;
+
+    return 0;
+}
+//output
+Before swapping: 2 5
+After swapping: 5 2
+  
+  
