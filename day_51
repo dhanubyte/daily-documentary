@@ -14,7 +14,24 @@
 
 **Status:** Browser notification permission and actual delivery testing are pending.
   Cpp Templates topic 
-  //Templates in c++
+Definition:
+A template in C++ is a feature that allows us to write generic programs that work with different data types without rewriting the same code multiple times.
+Supports code reusability
+Syntax:
+ template <class T>
+return_type function_name(T a, T b) {
+    // statements
+}
+Types of Templates in C++
+1. Function Template: Used to create a generic function that works with different data types.
+2. Class Template: Used to create a generic class that works with different data types.
+Advantages
+1. Code reusability.
+2. Reduces code duplication.
+3. Supports multiple data types.
+4. Makes programs easier to maintain.
+5. Provides generic programming.
+//Templates in c++
 #include <iostream>
 using namespace std;
 template <typename T>
