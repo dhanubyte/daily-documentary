@@ -69,6 +69,7 @@ I'm learning to become a **full stack developer**.
 | 49 | Adding new features in project |
 | 50 | App updates and neo browser completion |
 | 51 | Remainder feature and Cpp template |
+| 52 | Oracle Ai Database foundation associate certificate |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
