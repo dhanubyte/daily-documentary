@@ -1,0 +1,152 @@
+1. Two Sum
+You are given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target.
+
+You may assume that each input would have exactly one solution, and you may not use the same element twice.
+
+You can return the answer in any order.
+class Solution(object):
+    def twoSum(self, nums, target):
+        """
+        :type nums: List[int]
+        :type target: int
+        :rtype: List[int]
+        """
+        for i in range(len(nums)):
+            for j in range(i+1,len(nums)):
+                if nums[i]+nums[j]==target:
+                    return [i,j]
+
+
+//CPP
+          //A shopping appplication needs to compare two products.Write a function template larger(T a, T b) that returns larger value.Call it for two integers and two  double values
+
+#include <iostream>
+using namespace std;
+template <typename T>
+T larger(T a, T b){
+    return (a>b?a:b);
+}
+
+int main() {
+    // Write C++ code here
+
+    cout<<"The smallest product is: "<<larger(1,2)<<endl;
+    cout<<"The smallest product is: "<<larger(5.4,90.5)<<endl;
+    return 0;
+}
+//output
+The smallest product is: 2
+The smallest product is: 90.5
+//A game must exchange two player scores.Write a function template exchangeValues(T& a, T& b) using a temporary variable.Demonstrate it with two integers and two characters.Print noth pairs after swapping...
+#include<iostream>
+using namespace std;
+template <typename T>
+void exchangeValues(T &a, T &b){
+    T temp=a;
+    a=b;
+    b=temp;
+ 
+}
+int  main (){
+    int a=5, b=8;
+    cout<<"Before swapping: "<< a <<" "<< b <<endl;
+    exchangeValues(a,b);
+    cout<<"After swapping: "<< a <<" "<< b <<endl;
+    return 0;
+}
+//output
+Before swapping: 5 8
+After swapping: 8 5
+//Computer Networks
+3 way Handshake theorem 
+  TCP Three-Way Handshake
+1. Definition
+
+The three-way handshake is the process TCP uses to establish a reliable connection between a client and a server before any data is sent. It synchronizes sequence numbers and confirms both sides are ready.
+
+2. Phases of a TCP Connection
+Phase	Mechanism
+Connection establishment	3-way handshake (SYN, SYN-ACK, ACK)
+Data transfer	Segments sent with ACKs
+Connection termination	4-way handshake (FIN, ACK, FIN, ACK)
+3. Steps of the Handshake
+Step	Sender	Packet	Meaning
+1	Client → Server	SYN (seq = x)	Client requests a connection and sends its initial sequence number
+2	Server → Client	SYN + ACK (seq = y, ack = x+1)	Server accepts, acknowledges the client's SYN and sends its own sequence number
+3	Client → Server	ACK (ack = y+1)	Client acknowledges the server's SYN, so the connection is established
+4. Diagram
+   Client                          Server
+     |                                |
+     | -------- SYN (seq=x) --------> |   Step 1
+     |                                |
+     | <--- SYN+ACK (seq=y, ack=x+1)- |   Step 2
+     |                                |
+     | -------- ACK (ack=y+1) ------> |   Step 3
+     |                                |
+     | <====== DATA TRANSFER ======>  |   ESTABLISHED ✅
+     |                                |
+     | -------- FIN ----------------> |   Step 1 (close)
+     | <------- ACK ----------------- |   Step 2
+     | <------- FIN ----------------- |   Step 3
+     | -------- ACK ----------------> |   Step 4
+5. Data Transfer
+
+After the handshake, the client sends the request (like an HTTP request) and the server replies. Every segment is acknowledged, and lost segments are retransmitted.
+
+6. Connection Termination (4-Way Handshake)
+Client sends FIN (I'm done sending).
+Server sends ACK.
+Server sends its own FIN (I'm done too).
+Client sends ACK, then waits in the TIME_WAIT state before closing.
+7. Why Three Steps?
+Both sides must confirm that the other can send and receive.
+Both sides must agree on initial sequence numbers (ISN).
+It prevents old duplicate connection requests from creating false connections.
+8. Key Points
+Works at the Transport Layer (TCP).
+It is a procedure/protocol, not a theorem.
+Used by HTTP, HTTPS, FTP, SMTP and others.
+UDP has no handshake (connectionless).
+                          
+//Articles in English
+1. Definition
+
+An article is a word that comes before a noun to show whether the noun is specific or general. It's a type of determiner.
+
+2. Types of Articles
+Type	Words	Use
+Indefinite	a, an	Non-specific, any one thing
+Definite	the	Specific, a particular thing
+Zero article	(no article)	Plural, uncountable, general ideas
+3. Indefinite Articles (A / An)
+
+Rule: Use only with singular countable nouns.
+
+A goes before a consonant sound: a book, a university, a one-rupee coin
+An goes before a vowel sound: an apple, an hour, an MBA
+
+⚠️ It depends on sound, not spelling. "University" starts with a "yoo" sound, so it's a university. "Hour" has a silent h, so it's an hour.
+
+4. Definite Article (The)
+
+Use the when:
+
+The thing is already known or mentioned: I saw a dog. The dog was big.
+There is only one of its kind: the sun, the moon, the Earth
+Superlatives: the best, the tallest
+Rivers, oceans, mountain ranges: the Ganga, the Himalayas
+Specific groups or nationalities: the Indians, the rich
+Musical instruments: the guitar
+Ordinal numbers: the first, the second
+5. Zero Article (No Article)
+
+Skip the article with:
+
+Plural general nouns: Dogs are loyal.
+Uncountable general nouns: Water is essential.
+Names of people, cities, countries: Dhanu, Delhi, India
+Languages and subjects: English, Maths
+Meals and sports: breakfast, cricket
+A / An = any one
+The = that particular one
+No article = general / plural / uncountable
