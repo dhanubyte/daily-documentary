@@ -1,0 +1,222 @@
+DSA practise
+  Q1. What is DSA?
+
+Definition
+
+DSA stands for Data Structures and Algorithms.
+
+Data Structure: a way of organizing and storing data in memory so that it can be accessed and modified efficiently.
+Examples: Array, Linked List, Stack, Queue, Tree, Graph.
+Algorithm: a step-by-step procedure to solve a problem. Examples: searching, sorting.
+
+Together, they decide how fast (time) and how memory-efficient (space) a program is.
+
+Classification of Data Structures
+
+Data Structures
+├── Primitive:      int, float, char, double
+└── Non-Primitive
+    ├── Linear:     Array, Linked List, Stack, Queue
+    └── Non-Linear: Tree, Graph
+
+Why DSA is important
+
+Makes programs faster and more memory-efficient.
+Helps solve complex problems in a structured way.
+Essential for coding interviews and placements.
+Forms the base for advanced fields such as AI/ML, databases and operating systems.
+
+Example
+
+Searching a name in a phone contact list. Linear search checks the names one by one, which is slow. 
+    Binary search on a sorted list is much faster. The data structure (sorted list) plus the algorithm (binary search) gives the efficiency.
+Q2. Algorithms and Asymptotic Notations
+
+Algorithm
+
+A finite sequence of well-defined steps to solve a problem.
+
+Characteristics of an algorithm
+
+Input: zero or more inputs.
+Output: at least one output.
+Definiteness: every step is clear and unambiguous.
+Finiteness: it must terminate after a finite number of steps.
+Effectiveness: every step is simple enough to be carried out.
+
+Example: algorithm to add two numbers
+  Step 1: Start
+Step 2: Read a, b
+Step 3: sum = a + b
+Step 4: Print sum
+Step 5: Stop
+  #include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+    cout << "Enter two numbers: ";
+    cin >> a >> b;
+    cout << "Sum = " << a + b << endl;
+    return 0;
+}
+Asymptotic Notations
+
+They describe how the running time of an algorithm grows as the input size n becomes very large.
+
+Notation	Name	Meaning	Usually used for
+O(g(n))	Big O	Upper bound	Worst case
+Ω(g(n))	Omega	Lower bound	Best case
+Θ(g(n))	Theta	Tight bound (both upper and lower)	Average / exact case
+  Order of growth
+
+O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ) < O(n!)
+  Q3. Insert an Element at the Middle of an Array
+
+Description
+
+To insert at the middle, find the position pos = n / 2. Shift all elements from pos to the end one step to the right to make space.
+Place the new element at pos and increase n by 1.
+Algorithm
+
+1. Read the array of size n
+2. Read the element x to insert
+3. pos = n / 2
+4. for i = n-1 down to pos: arr[i+1] = arr[i]
+5. arr[pos] = x
+6. n = n + 1
+7. Print the array
+  #include <iostream>
+using namespace std;
+
+int main() {
+    int arr[100], n, x;
+
+    cout << "Enter size of array: ";
+    cin >> n;
+
+    cout << "Enter " << n << " elements:\n";
+    for (int i = 0; i < n; i++)
+        cin >> arr[i];
+
+    cout << "Enter element to insert in the middle: ";
+    cin >> x;
+
+    int pos = n / 2;                   // middle position
+
+    for (int i = n - 1; i >= pos; i--)
+        arr[i + 1] = arr[i];           // shift right
+
+    arr[pos] = x;                      // insert
+    n++;
+
+    cout << "Array after insertion:\n";
+    for (int i = 0; i < n; i++)
+        cout << arr[i] << " ";
+    cout << endl;
+
+    return 0;
+}
+Q4. Bubble Sort
+
+Description
+
+Bubble sort repeatedly compares adjacent elements and swaps them if they are in the wrong order. After each pass, 
+the largest remaining element "bubbles up" to its correct position at the end. At most n - 1 passes are needed.
+  #include <iostream>
+using namespace std;
+
+int main() {
+    int arr[100], n;
+
+    cout << "Enter size of array: ";
+    cin >> n;
+
+    cout << "Enter " << n << " elements:\n";
+    for (int i = 0; i < n; i++)
+        cin >> arr[i];
+
+    for (int i = 0; i < n - 1; i++) {
+        bool swapped = false;
+        for (int j = 0; j < n - i - 1; j++) {
+            if (arr[j] > arr[j + 1]) {
+                int temp = arr[j];
+                arr[j] = arr[j + 1];
+                arr[j + 1] = temp;
+                swapped = true;
+            }
+        }
+        if (!swapped)                  // already sorted, stop early
+            break;
+    }
+
+    cout << "Sorted array:\n";
+    for (int i = 0; i < n; i++)
+        cout << arr[i] << " ";
+    cout << endl;
+
+    return 0;
+}
+Q5. Traversing and Deleting an Element in an Array
+(a) Traversal
+
+Description
+
+Visiting every element of the array exactly once, usually from index 0 to n-1, to display or process it.
+  (b) Deletion
+
+Description
+
+To delete the element at position pos, shift all elements after pos one step to the left. This overwrites the deleted element. Then decrease n by 1.
+#include <iostream>
+using namespace std;
+
+int main() {
+    int arr[100], n, pos;
+
+    cout << "Enter size of array: ";
+    cin >> n;
+
+    cout << "Enter " << n << " elements:\n";
+    for (int i = 0; i < n; i++)
+        cin >> arr[i];
+
+    // Traversal
+    cout << "Array elements (traversal):\n";
+    for (int i = 0; i < n; i++)
+        cout << arr[i] << " ";
+
+    // Deletion
+    cout << "\nEnter position to delete (0 to " << n - 1 << "): ";
+    cin >> pos;
+
+    if (pos < 0 || pos >= n) {
+        cout << "Invalid position!" << endl;
+    } else {
+        for (int i = pos; i < n - 1; i++)
+            arr[i] = arr[i + 1];       // shift left
+        n--;
+
+        cout << "Array after deletion:\n";
+        for (int i = 0; i < n; i++)
+            cout << arr[i] << " ";
+        cout << endl;
+    }
+
+    return 0;
+}
+//PEL
+Today was a great day for me! 😊
+
+I took part in an activity called "HRs and Students", where the roles were reversed. As a student, I got to ask the questions to the HRs instead of answering them.
+
+I asked things like:
+
+What is your company's main objective?
+Which qualities do you expect from employees?
+
+My questions left the HRs thinking for a moment, and my friends appreciated how confident and thoughtful they were.
+
+This activity taught me that an interview is a two-way conversation. Asking the right questions shows curiosity, confidence and the ability to think beyond just getting a job.
+
+Thank you to our sir for this great learning experience! 🙏
