@@ -73,6 +73,7 @@ I'm learning to become a **full stack developer**.
 | 53 | Maths practise and Discussing with brother about career |
 | 54 | Cpp practise questions, 3 way handshake in TCP and Articles |
 | 55 | DSA overview and algorithms and activity in class |
+| 56 | Computer networks and maths preparation |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
