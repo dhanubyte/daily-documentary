@@ -1,0 +1,398 @@
+CPP practise test 
+  
+#include<iostream>
+#include<iomanip>
+using namespace std;
+
+class Student {
+public:
+    int roll;
+    int s1_marks;
+    int s2_marks;
+
+    ~Student() {
+        cout << "The roll no. of student is: " << roll << endl;
+
+        float avg = (s1_marks + s2_marks) / 2.0;
+
+        cout << fixed << setprecision(2);
+        cout << "Avg marks: " << avg << endl;
+    }
+};
+
+int main() {
+    Student s1;
+
+    s1.roll = 5;
+    s1.s1_marks = 75;
+    s1.s2_marks = 84;
+
+    return 0;
+}
+
+
+//store the sales of two shops over three days in a 2d array:{{12,15,10},{20,18,22}}.Write a program to print the total sales of each shope using nested loops..
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int sales[2][3] = {
+        {12, 15, 10},
+        {20, 18, 22}
+    };
+
+    for (int i = 0; i < 2; i++) {
+        int total = 0;
+
+        for (int j = 0; j < 3; j++) {
+            total = total + sales[i][j];
+        }
+
+        cout << "Total sales of Shop " << i + 1
+             << " = " << total << endl;
+    }
+
+    return 0;
+}
+
+//Write a function addStock(int *p, int n) that increases the original stock by n using dereferencing.Start with stock=25, add 7, and display the updated stock..
+
+#include <iostream>
+using namespace std;
+
+void addStock(int *p, int n) {
+    *p = *p + n;
+}
+
+int main() {
+    int stock = 25;
+
+    addStock(&stock, 7);
+
+    cout << "Updated stock: " << stock;
+
+    return 0;
+}
+
+//Write a program to store the names and marks of two students(Aman 82, Riya 91) in marks.txt .
+//Close the output stream, reopen for reading,and display both records.check whethereach file opens..
+
+#include <iostream>
+#include <fstream>
+using namespace std;
+
+int main()
+{
+    string name;
+    int marks;
+
+    // Writing into file
+    ofstream fout("marks.txt");
+
+    if (!fout)
+    {
+        cout << "File cannot be opened for writing";
+        return 1;
+    }
+
+    fout << "Aman 82" << endl;
+    fout << "Riya 91" << endl;
+
+    fout.close();
+
+    // Reading from file
+    ifstream fin("marks.txt");
+
+    if (!fin)
+    {
+        cout << "File cannot be opened for reading";
+        return 1;
+    }
+
+    cout << "Student Records:" << endl;
+
+    while (fin >> name >> marks)
+    {
+        cout << "Name: " << name
+             << " Marks: " << marks << endl;
+    }
+
+    fin.close();
+
+    return 0;
+}
+DSA PRACTISE TEST
+  1. Bubble Sort
+Definition: Bubble Sort is a sorting technique that compares two adjacent elements and swaps them if they are in the wrong order. 
+This process repeats until the array is sorted.
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a[] = {5, 3, 8, 2, 1};
+    int n = 5;
+
+    for(int i = 0; i < n-1; i++)
+    {
+        for(int j = 0; j < n-i-1; j++)
+        {
+            if(a[j] > a[j+1])
+            {
+                int temp = a[j];
+                a[j] = a[j+1];
+                a[j+1] = temp;
+            }
+        }
+    }
+
+    for(int i = 0; i < n; i++)
+        cout << a[i] << " ";
+
+    return 0;
+}
+2. Insertion Sort
+Definition: Insertion Sort is a sorting technique that takes one element at a time and inserts it into
+its correct position in the already sorted portion of the array.
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a[] = {5, 3, 8, 2, 1};
+    int n = 5;
+
+    for(int i = 1; i < n; i++)
+    {
+        int key = a[i];
+        int j = i - 1;
+
+        while(j >= 0 && a[j] > key)
+        {
+            a[j+1] = a[j];
+            j--;
+        }
+
+        a[j+1] = key;
+    }
+
+    for(int i = 0; i < n; i++)
+        cout << a[i] << " ";
+
+    return 0;
+}
+Deletion sort
+Important: Deletion Sort is not a standard, commonly recognized sorting algorithm like the other four
+  #include <iostream>
+using namespace std;
+
+int main()
+{
+    int a[] = {5, 3, 8, 2, 1};
+    int n = 5;
+
+    for(int i = 0; i < n-1; i++)
+    {
+        int minIndex = i;
+
+        for(int j = i+1; j < n; j++)
+        {
+            if(a[j] < a[minIndex])
+                minIndex = j;
+        }
+
+        int temp = a[i];
+        a[i] = a[minIndex];
+        a[minIndex] = temp;
+    }
+
+    for(int i = 0; i < n; i++)
+        cout << a[i] << " ";
+
+    return 0;
+}
+4. Heap Sort
+Definition: Heap Sort is a comparison-based sorting technique that uses a binary heap data structure. 
+It builds a max heap and repeatedly moves the largest element to the end.
+
+#include <iostream>
+using namespace std;
+
+void heapify(int a[], int n, int i)
+{
+    int largest = i;
+    int l = 2*i + 1;
+    int r = 2*i + 2;
+
+    if(l < n && a[l] > a[largest])
+        largest = l;
+
+    if(r < n && a[r] > a[largest])
+        largest = r;
+
+    if(largest != i)
+    {
+        swap(a[i], a[largest]);
+        heapify(a, n, largest);
+    }
+}
+
+int main()
+{
+    int a[] = {5, 3, 8, 2, 1};
+    int n = 5;
+
+    for(int i = n/2-1; i >= 0; i--)
+        heapify(a, n, i);
+
+    for(int i = n-1; i > 0; i--)
+    {
+        swap(a[0], a[i]);
+        heapify(a, i, 0);
+    }
+
+    for(int i = 0; i < n; i++)
+        cout << a[i] << " ";
+
+    return 0;
+}
+5. Merge Sort
+Definition: Merge Sort is a divide-and-conquer sorting technique that divides an array into smaller parts, 
+sorts them separately, and merges them into a single sorted array.
+
+#include <iostream>
+using namespace std;
+
+void merge(int a[], int l, int m, int r)
+{
+    int i = l, j = m+1, k = 0;
+    int temp[100];
+
+    while(i <= m && j <= r)
+    {
+        if(a[i] < a[j])
+            temp[k++] = a[i++];
+        else
+            temp[k++] = a[j++];
+    }
+
+    while(i <= m)
+        temp[k++] = a[i++];
+
+    while(j <= r)
+        temp[k++] = a[j++];
+
+    for(i = l, k = 0; i <= r; i++)
+        a[i] = temp[k++];
+}
+
+void mergeSort(int a[], int l, int r)
+{
+    if(l < r)
+    {
+        int m = (l+r)/2;
+
+        mergeSort(a, l, m);
+        mergeSort(a, m+1, r);
+        merge(a, l, m, r);
+    }
+}
+
+int main()
+{
+    int a[] = {5, 3, 8, 2, 1};
+    int n = 5;
+
+    mergeSort(a, 0, n-1);
+
+    for(int i = 0; i < n; i++)
+        cout << a[i] << " ";
+
+    return 0;
+}
+- Bus: One main cable.
+- Star: One central device.
+- Ring: Circular connection.
+- Mesh: Multiple connections.
+- Tree: Branch-like structure.
+- Hybrid: Combination of networks.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
