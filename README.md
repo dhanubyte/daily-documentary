@@ -75,6 +75,7 @@ I'm learning to become a **full stack developer**.
 | 55 | DSA overview and algorithms and activity in class |
 | 56 | Computer networks and maths preparation |
 | 57 | Maths & computer networks preparation |
+| 58 | Cpp practise and sorting algorithms |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
