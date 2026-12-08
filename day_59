@@ -1,0 +1,145 @@
+DSA topics and practise test 
+  1. What is a Linked List?
+Definition: A Linked List is a linear data structure in which elements (called nodes) are stored at different memory locations and connected using pointers.
+
+Each node contains two parts:
+1. Data: Stores the actual value.
+2. Pointer (Next): Stores the address of the next node.
+  
+2. Structure of a Linked List
+In C++, we use a struct to create a node.
+
+Syntax:
+struct Node
+{
+    int data;
+    Node *next;
+};
+#include <iostream>
+using namespace std;
+
+struct Node
+{
+    int data;
+    Node *next;
+};
+
+int main()
+{
+    Node *head = new Node;
+    Node *second = new Node;
+    Node *third = new Node;
+
+    head->data = 10;
+    head->next = second;
+
+    second->data = 20;
+    second->next = third;
+
+    third->data = 30;
+    third->next = NULL;
+
+    Node *temp = head;
+
+    while(temp != NULL)
+    {
+        cout << temp->data << " ";
+        temp = temp->next;
+    }
+
+    return 0;
+}
+output:
+10 20 30 
+3. Different Types of Linked Lists
+There are mainly four types of linked lists.
+  Definition: A Singly Linked List is a linked list in which each node contains data and a pointer to the next node.
+- Traversal is possible only in the forward direction.
+- Each node points to the next node.
+- Last node points to NULL.
+Example: 10 → 20 → 30 → NULL
+2. Doubly Linked List
+    Definition: A Doubly Linked List is a linked list in which each node contains three parts: previous pointer, data and next pointer.
+- Traversal is possible in both directions.
+- Each node has two pointers.
+- Requires extra memory.
+Example: NULL ← 10 ⇄ 20 ⇄ 30 → NULL
+  3. Circular Singly Linked List
+      Definition: A Circular Linked List is a linked list in which the last node points back to the first node instead of NULL.
+- Forms a circular structure.
+- No NULL pointer at the end.
+- Traversal can start from any node.
+Example: 10 → 20 → 30 → back to 10
+  4. Insertion Operations in Linked List
+Definition: Insertion is the operation of adding a new node to an existing linked list.
+
+There are three main insertion operations:
+1. Insertion at the beginning.
+2. Insertion at the end.
+3. Insertion at a specific position.
+A. Insertion at the Beginning
+Definition: Insertion at the beginning means adding a new node before the first node of the linked list.
+  #include <iostream>
+using namespace std;
+
+struct Node
+{
+    int data;
+    Node *next;
+};
+
+int main()
+{
+    Node *head = new Node{10, NULL};
+
+    Node *second = new Node{20, NULL};
+    head->next = second;
+
+    Node *newNode = new Node;
+    newNode->data = 5;
+
+    newNode->next = head;
+    head = newNode;
+
+    Node *temp = head;
+
+    while(temp != NULL)
+    {
+        cout << temp->data << " ";
+        temp = temp->next;
+    }
+
+    return 0;
+}
+
++----------------------------+----------------------------+
+|           ARRAY            |        LINKED LIST         |
++----------------------------+----------------------------+
+| 1. Elements are stored in  | 1. Nodes are stored in     |
+|    continuous memory.      |    different memory        |
+|                            |    locations.              |
++----------------------------+----------------------------+
+| 2. Size is fixed in a      | 2. Size is dynamic.        |
+|    normal static array.    |                            |
++----------------------------+----------------------------+
+| 3. Direct access using     | 3. Sequential access       |
+|    index is possible.      |    is required.            |
++----------------------------+----------------------------+
+| 4. Insertion is costly     | 4. Insertion is easier     |
+|    due to shifting.        |    using pointers.         |
++----------------------------+----------------------------+
+| 5. Deletion may require    | 5. Deletion is done by     |
+|    shifting elements.     |    changing pointers.      |
++----------------------------+----------------------------+
+| 6. Requires less memory    | 6. Requires extra memory   |
+|    per element.            |    for pointers.           |
++----------------------------+----------------------------+
+| 7. Access time is O(1).    | 7. Access time is O(n).    |
++----------------------------+----------------------------+
+| 8. Example: int a[5];      | 8. Example: Node *head;    |
++----------------------------+----------------------------+
+
+  
+      
+  
+    
