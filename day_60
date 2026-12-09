@@ -1,0 +1,107 @@
+Attended program 
+  11th International Conference on Engineering Trends in Computing and Information and Technology(ICETCIT)...
+PEA exam preparation 
+  UNIT I – NUMBER SYSTEM & AVERAGE
+
+1. NUMBER SYSTEM
+
+Even Number: n = 2k
+Odd Number: n = 2k + 1
+Sum of first n natural numbers = n(n+1)/2
+Sum of first n even numbers = n(n+1)
+Sum of first n odd numbers = n²
+
+Divisibility Rules:
+2  → Last digit is even
+3  → Sum of digits divisible by 3
+4  → Last two digits divisible by 4
+5  → Last digit is 0 or 5
+6  → Divisible by both 2 and 3
+8  → Last three digits divisible by 8
+9  → Sum of digits divisible by 9
+10 → Last digit is 0
+11 → Difference of alternate digit sums is 0 or multiple of 11
+
+HCF × LCM = Product of two numbers
+
+Dividend = Divisor × Quotient + Remainder
+
+2. AVERAGE
+
+Average = Sum of observations / Number of observations
+
+Sum = Average × Number of observations
+
+Missing Number = Required Total - Known Sum
+
+Average of consecutive numbers = (First + Last) / 2
+
+New Average = New Total / New Number of observations
+
+Combined Average =
+(Total sum of all groups) / (Total number of observations)
+
+Percentage Average Change:
+If every value increases by x, average increases by x.
+If every value decreases by x, average decreases by x.
+UNIT II – PERCENTAGE, PROFIT, LOSS & DISCOUNT
+
+1. PERCENTAGE
+
+Percentage = (Value / Total) × 100
+
+X% of Y = (X / 100) × Y
+
+Fraction to Percentage = Fraction × 100
+
+Percentage to Fraction = Percentage / 100
+
+Percentage Increase =
+(Increase / Original Value) × 100
+
+Percentage Decrease =
+(Decrease / Original Value) × 100
+
+New Value after Increase =
+Original Value × (100 + Increase%) / 100
+
+New Value after Decrease =
+Original Value × (100 - Decrease%) / 100
+
+Successive Percentage Change =
+A + B + (A × B / 100)
+
+Use positive sign for increase and negative sign for decrease.
+
+2. PROFIT
+
+Profit = Selling Price (SP) - Cost Price (CP)
+
+Profit% = (Profit / CP) × 100
+
+SP = CP × (100 + Profit%) / 100
+
+CP = SP × 100 / (100 + Profit%)
+
+3. LOSS
+
+Loss = CP - SP
+
+Loss% = (Loss / CP) × 100
+
+SP = CP × (100 - Loss%) / 100
+
+CP = SP × 100 / (100 - Loss%)
+
+4. DISCOUNT
+
+Discount = Marked Price (MP) - Selling Price (SP)
+
+Discount% = (Discount / MP) × 100
+
+SP = MP × (100 - Discount%) / 100
+
+MP = SP × 100 / (100 - Discount%)
+
+Successive Discount =
+A + B - (A × B / 100)
