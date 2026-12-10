@@ -70,14 +70,15 @@ I'm learning to become a **full stack developer**.
 | 50 | App updates and neo browser completion |
 | 51 | Remainder feature and Cpp template |
 | 52 | Oracle Ai Database foundation associate certificate |
-| 53 | Maths practise and Discussing with brother about career |
-| 54 | Cpp practise questions, 3 way handshake in TCP and Articles |
+| 53 | Maths practice and Discussing with brother about career |
+| 54 | Cpp practice questions, 3 way handshake in TCP and Articles |
 | 55 | DSA overview and algorithms and activity in class |
 | 56 | Computer networks and maths preparation |
 | 57 | Maths & computer networks preparation |
-| 58 | Cpp practise and sorting algorithms |
-| 59 | DSA practise questions |
+| 58 | Cpp practice and sorting algorithms |
+| 59 | DSA practice questions |
 | 60 | 11th (ICETCIT) in lpu |
+| 61 | Maths and PEL speaking practice |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
