@@ -1,0 +1,82 @@
+DSA practise Heap
+  A heap is a complete binary tree (filled level by level, left to right) with one rule:
+Min heap:        1
+               /   \
+              3     2
+             / \   /
+            7   4 5
+
+Array: [1, 3, 2, 7, 4, 5]
+Min heap: parent ≤ children, so the smallest is on top
+Max heap: parent ≥ children, so the largest is on top
+
+  It's stored as an array. For index i (starting at 0):
+
+Left child: 2i + 1
+Right child: 2i + 2
+Parent: (i - 1) // 2
+speaking activity PEL
+  https://chatgpt.com/s/m_6b1be309c2108191a4e7dd01accb50eb
+  Title: "A Small Spill, A Strong Team" 🎨
+
+In this picture, I can see a group of students working together on a project, probably for a school exhibition. Suddenly,
+a box of colour has fallen on their project. One girl looks shocked and tense, maybe because she feels it happened due to her. Her friends are looking at her.
+
+I think they had worked hard on this project for many days, and the exhibition was very close. For a moment, everyone was worried. 
+But then one of her friends said, "Don't worry, it was an accident. We can fix it together."
+
+They divided the work. Some cleaned the colour, some remade the damaged part, and the girl repainted it with more care. 
+They finished on time, and their project was appreciated at the exhibition.
+
+This picture teaches us that mistakes can happen to anyone. Instead of blaming each other, 
+we should stay calm and solve the problem as a team.
+
+https://chatgpt.com/s/m_6b1be4ab611c8191bf88f2993ca299a7
+  Title: "Honesty on the Way to School" 👛
+
+In this picture, I can see a man busy talking on his mobile phone while walking on the road. While taking something out of his pocket, 
+  his wallet falls down, but he does not notice it. Some children are going to school, and one boy suddenly sees the wallet and picks it up.
+
+I think the man was on an important call, so he was not paying attention. The boy quickly runs after him and says, "Uncle, you dropped your wallet!"
+
+The man checks his pocket and is surprised. He feels relieved because the wallet had his money and important cards. 
+He thanks the boy and praises his honesty. The boy feels happy and goes to school with his friends.
+
+This picture teaches us that honesty is a great quality. We should return things that don't belong to us. 
+It also reminds us to stay alert while using mobile phones on the road.
+
+  Speaking about My projects what i had done so far...
+  Hello everyone, my name is Dhanunjaya, and I am a B.Tech Computer Science student at Lovely Professional University. 
+  Today, I would like to talk about the projects I have worked on.
+
+First, I worked on ECE projects. One was a gas detection system for the kitchen. Its aim is to detect a gas leak early and alert people, 
+so that accidents can be avoided. The second was smart water management, which focuses on using water wisely and reducing wastage.
+
+Next is our design thinking team project, "Where Did I Park?" Students often struggle to find their two-wheelers near the academic blocks. 
+We studied this problem from the user's point of view. I worked as the Documentation Lead.
+
+I also enjoy web development using HTML, CSS and JavaScript. I built Quote Canvas, which has more than one hundred quotes, 
+changing backgrounds based on category, and an option to save favourites. I also created my personal portfolio website to showcase my work, and 
+a mini calculator to practise my JavaScript logic.
+
+Currently, I am building a Smart To-Do app. The goal is to help users organise their daily tasks and manage time better.
+
+These projects taught me problem solving, teamwork and patience. I learned that a good project starts with understanding a real problem.
+In the future, I want to become a software developer and explore AI and machine learning.
+
+Thank you!
+
+Last working day of 3rd semester ......
+   
+Today was the last working day of my 3rd semester. 🥹
+
+This sem gave me a lot. I completed several certifications, met good friends and enjoyed a lot. 
+I also started using my time better and stayed away from unnecessary things.
+
+Slowly, I'm understanding what is what, and the reality of things. 
+Not everything is how I imagined it, but that's how we grow.
+
+I'm not where I want to be yet, but I'm not the same person who started this sem.
+Thank you, 3rd sem. On to the next one 🚀
+
+  
