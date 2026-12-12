@@ -1,0 +1,229 @@
+Design Thinking preparation 
+  UNIT 1: FOUNDATIONS OF LEARNING, CREATIVITY AND DESIGN THINKING
+1. Learning and Creative Thinking
+Learning: Learning is the process of acquiring new knowledge, skills and understanding through study, observation and practice.
+
+Example: Learning Python programming by studying variables, loops and functions.
+
+Creative Thinking: Creative thinking is the ability to generate new, original and useful ideas to solve problems.
+
+Example: Developing a mobile application to help students manage assignments and deadlines.
+2. Brain Processing Dynamics
+Focused Mode: Focused mode is a state of thinking in which the brain concentrates deeply on a particular task or problem.
+
+Example: Concentrating on solving a mathematical problem without distractions.
+
+Diffuse Mode: Diffuse mode is a relaxed state of thinking in which the brain connects different ideas and helps generate creative solutions.
+
+Example: Finding a solution to a programming problem while taking a walk.
+3. Learning Frameworks and VARK Model
+Learning Framework: A learning framework is a structured approach that explains how people acquire, understand and apply knowledge.
+
+Example: Learning programming through theory, practical exercises and projects.
+
+VARK Model: VARK is a learning model that identifies four learning preferences: Visual, Aural, Read/Write and Kinesthetic.
+- Visual: Learning through images, diagrams and charts.
+  Example: Understanding networking through diagrams.
+- Aural: Learning through listening and discussions.
+  Example: Understanding a topic through classroom lectures.
+- Read/Write: Learning through reading and writing information.
+  Example: Studying textbooks and preparing notes.
+- Kinesthetic: Learning through practical activities and experiences.
+  Example: Learning HTML by creating a website.
+4. Functional Fixedness and Cognitive Blocks
+Functional Fixedness: Functional fixedness is the inability to see alternative uses of an object beyond its traditional purpose.
+
+Example: Using a cardboard box only for storage instead of using it to create a laptop stand.
+
+Cognitive Blocks: Cognitive blocks are mental barriers that prevent people from thinking creatively or finding alternative solutions.
+
+Types:
+1. Perceptual Blocks: Difficulty seeing a problem from different perspectives.
+   Example: Thinking that only teachers can solve students' academic problems.
+2. Emotional Blocks: Fear or anxiety that prevents creative thinking.
+   Example: Not sharing an idea because of fear of criticism.
+3. Cultural Blocks: Traditional beliefs that limit new ideas.
+   Example: Believing that learning is possible only through classroom teaching.
+4. Intellectual Blocks: Lack of knowledge or problem-solving skills.
+   Example: Unable to solve a programming problem due to a lack of programming knowledge.
+5. Environmental Blocks: External conditions that disturb creative thinking.
+   Example: Noise and interruptions during brainstorming.
+5. Creativity, Invention and Innovation
+Creativity: Creativity is the ability to generate original and useful ideas.
+
+Example: Thinking of an application that helps students organise their daily tasks.
+
+Invention: Invention is the process of creating something completely new that did not exist before.
+
+Example: Invention of the telephone.
+
+Innovation: Innovation is the process of improving or implementing an idea, product or service to provide better value.
+
+Example: Improving traditional mobile phones by introducing smartphones with touchscreens.
+6. Foundations of Design Thinking
+Design Thinking: Design Thinking is a human-centred problem-solving approach that focuses on understanding users' needs and developing innovative solutions.
+
+Example: Developing a student attendance application after understanding students' difficulties with the existing system.
+
+Principles of Design Thinking:
+1. Human-Centred Design: Designing products according to users' needs.
+   Example: Creating an easy-to-use banking application.
+2. Empathy: Understanding users' feelings and difficulties.
+   Example: Interviewing students to understand their academic problems.
+3. Collaboration: Working together to generate solutions.
+   Example: A team of developers and designers developing an application.
+4. Experimentation: Trying different solutions to identify the best one.
+   Example: Testing different website layouts.
+5. Iteration: Improving a solution repeatedly based on feedback.
+   Example: Updating an application after receiving user feedback.
+7. History and Evolution of Design Thinking
+History and Evolution of Design Thinking: It refers to the development of design from traditional product creation into a human-centred approach to solving real-world problems.
+
+Example: Traditional chair designing focused mainly on basic functionality, whereas modern chair designing considers comfort, adjustability and user requirements.
+8. Stanford d.school Design Thinking Framework
+Stanford d.school Framework: It is a five-stage human-centred design process used to understand problems and develop effective solutions.
+
+Five Stages:
+1. Empathize: Understanding users' needs and feelings.
+   Example: Interviewing students about assignment management problems.
+2. Define: Identifying and clearly describing the main problem.
+   Example: Students forget assignment deadlines because they use multiple platforms.
+3. Ideate: Generating different ideas to solve the problem.
+   Example: Thinking of a reminder application and daily planner.
+4. Prototype: Creating a basic model of the proposed solution.
+   Example: Designing a paper layout of a student reminder application.
+5. Test: Evaluating the prototype with users and collecting feedback.
+   Example: Asking students to test the application design.
+9. IDEO Human-Centred Design Framework
+IDEO Framework: It is a human-centred design approach that develops solutions by considering people's needs, technical possibilities and business sustainability.
+
+Three Main Elements:
+1. Desirability: Determines whether people need or want the solution.
+   Example: Students need an application to manage assignments.
+2. Feasibility: Determines whether the solution can be technically developed.
+   Example: Developers can build the application using available technologies.
+3. Viability: Determines whether the solution is financially and practically sustainable.
+   Example: Maintaining the application within the available budget.
+10. Global Case Studies of Successful and Failed Designs
+Case Study: A case study is the detailed analysis of a real-world product, service or project to understand its success or failure.
+
+Successful Design – Google Maps:
+
+Example: Google Maps helps users find locations, navigate routes and get directions easily.
+
+Failed Design – Google Glass (Consumer Version):
+
+Example: Google Glass faced challenges related to high cost, privacy concerns and limited everyday usefulness for many consumers.
+UNIT 2: EMPATHY, OBSERVATION AND PROBLEM IDENTIFICATION
+1. User Empathy and Research Methods
+User Empathy: User empathy is the ability to understand users' feelings, needs, experiences and difficulties.
+
+Example: Understanding why students face difficulties while using their college attendance application.
+
+User Research Methods: User research methods are techniques used to collect information about users' needs, behaviours and experiences.
+
+Example: Conducting interviews and surveys to understand students' requirements.
+2. Computational Empathy in Software Engineering
+Computational Empathy: Computational empathy is the application of user understanding and empathy in designing and developing software systems.
+
+Example: Developing a banking application with simple navigation and clear error messages so that users can easily understand it.
+3. Qualitative and Quantitative User Research
+Qualitative Research: Qualitative research is a method of collecting non-numerical information to understand users' feelings, opinions and experiences.
+
+Example: Interviewing students to understand why they find an online learning application difficult to use.
+
+Quantitative Research: Quantitative research is a method of collecting numerical data to measure user behaviour, preferences and performance.
+
+Example: Conducting a survey of 100 students and finding that 60 students experience slow application loading.
+4. Field Observation and AEIOU Framework
+Field Observation: Field observation is the process of observing users in their natural environment to understand their activities, behaviour and problems.
+
+Example: Observing students in a college canteen to identify problems related to food ordering and payment.
+
+AEIOU Framework: AEIOU is an observation framework used to organise user research into five categories: Activities, Environment, Interactions, Objects and Users.
+1. Activities: Actions performed by users.
+   Example: Ordering food in a canteen.
+2. Environment: The surroundings in which activities take place.
+   Example: College canteen and seating area.
+3. Interactions: Communication between users, objects and systems.
+   Example: Student interacting with the cashier.
+4. Objects: Physical or digital things used by people.
+   Example: Tables, chairs and payment machines.
+5. Users: People involved in the observed activities.
+   Example: Students, cashiers and canteen workers.
+5. User Interviews and Inquiry Techniques
+User Interview: A user interview is a research method in which designers ask questions directly to users to understand their needs, opinions and experiences.
+
+Example: Asking students about the problems they face while using an online learning platform.
+
+Types of Interview Questions:
+1. Open-Ended Questions: Questions that allow users to explain their answers in detail.
+   Example: What problems do you face while using online learning applications?
+2. Closed-Ended Questions: Questions that have limited answers, such as Yes or No.
+   Example: Do you use an online learning application?
+3. Follow-Up Questions: Additional questions asked to understand a previous answer more clearly.
+   Example: Which feature of the application is difficult for you?
+4. Probing Questions: Questions used to explore a user's answer in greater depth.
+   Example: Why do you find the payment process confusing?
+6. User Needs and Problem Identification
+User Needs: User needs are the requirements, expectations and essential things that people want from a product or service.
+
+Example: Students need an application that provides assignment reminders and study materials.
+
+Explicit User Needs: Explicit needs are requirements directly expressed by users.
+
+Example: A student says, "I need an application that sends assignment deadline reminders."
+
+Implicit User Needs: Implicit needs are hidden requirements that are not directly expressed but can be identified through observation and behaviour.
+
+Example: Observing that students frequently forget deadlines and identifying the need for automatic notifications.
+7. User Pain Points and Problem Identification
+User Pain Points: User pain points are the difficulties, frustrations and challenges experienced by users while using a product or service.
+
+Types of Pain Points:
+1. Financial Pain Points: Problems related to cost.
+   Example: An application has expensive subscription fees.
+2. Process Pain Points: Difficulties in completing a particular process.
+   Example: Students need to follow too many steps to submit assignments.
+3. Productivity Pain Points: Problems that waste users' time and effort.
+   Example: Students check multiple websites for assignment updates.
+4. Support Pain Points: Difficulties in receiving help or support.
+   Example: Users cannot easily contact customer support.
+Problem Identification: Problem identification is the process of recognising, analysing and clearly defining the actual problems faced by users.
+
+Example: Identifying that students miss assignment deadlines because information is spread across multiple platforms.
+8. User Personas and Target Archetypes
+User Persona: A user persona is a fictional representation of a typical user created using real research data, characteristics, needs and behaviours.
+
+Example:
+- Name: Rahul
+- Age: 20
+- Occupation: College Student
+- Goal: Complete assignments on time.
+- Need: Task reminders.
+- Problem: Frequently forgets deadlines.
+Target Archetype: A target archetype is a general category of users who share similar characteristics, behaviours, goals or requirements.
+
+Example: Busy students, organised students, procrastinating students and collaborative students.
+9. Empathy Mapping and User Insights
+Empathy Mapping: An empathy map is a visual tool used to understand users by analysing what they Say, Think, Do and Feel.
+
+Example:
+Section	Example
+Says	I forget assignment deadlines.
+Thinks	Managing multiple subjects is difficult.
+Does	Checks multiple platforms for updates.
+Feels	Confused and worried.
+
+
+User Insights: User insights are meaningful conclusions obtained by analysing user research, observations, behaviour and feedback.
+
+Example:
+
+Observation: Students frequently miss assignment deadlines.
+
+Insight: Students need a centralised platform to manage academic activities and deadlines.
+
+Observation: Observation is the process of watching and recording users' activities and behaviour.
+
+Example: Noticing that students frequently switch between different applications to check assignments.
