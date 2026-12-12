@@ -80,6 +80,7 @@ I'm learning to become a **full stack developer**.
 | 60 | 11th (ICETCIT) in lpu |
 | 61 | Maths and PEL speaking practice |
 | 62 | Add heap notes and personal project reflections |
+| 63 | Design Thinking preparation (end term exam) |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
