@@ -82,6 +82,7 @@ I'm learning to become a **full stack developer**.
 | 62 | Add heap notes and personal project reflections |
 | 63 | Design Thinking preparation (end term exam) |
 | 64 | Design Thinking preparation |
+| 65 | Design Thinking exam and Maths preparation |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
