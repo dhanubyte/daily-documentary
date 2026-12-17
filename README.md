@@ -85,6 +85,7 @@ I'm learning to become a **full stack developer**.
 | 65 | Design Thinking exam and Maths preparation |
 | 66 | Maths preparation |
 | 67 | Computer Networks Preparation and 100 day streak in matiks |
+| 68 | Personal reflections and LeetCode achievement |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
