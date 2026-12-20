@@ -88,6 +88,7 @@ I'm learning to become a **full stack developer**.
 | 68 | Personal reflections and LeetCode achievement |
 | 69 | Document reflections on friendship and personal growth |
 | 70 | Cloud computing preparation |
+| 71 | cloud computing and cpp preparation |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
