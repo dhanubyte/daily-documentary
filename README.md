@@ -89,6 +89,7 @@ I'm learning to become a **full stack developer**.
 | 69 | Document reflections on friendship and personal growth |
 | 70 | Cloud computing preparation |
 | 71 | cloud computing, cpp preparation and expense tracking |
+| 72 | C++ Preparation and received monthly quest badge(matiks) |  
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
