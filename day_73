@@ -1,0 +1,36 @@
+C++ subjective and mcq paper done...
+  I wrote wt i know about the concepts...They asked exception handling,inheritance and one class problem and constructor types....
+  Simple mcq i made mistake like in inheritance type i.e Vehicle and bike,car,lorry ..This is Hierarchial inheritance but i marked multiple inheritance 
+    i didn't read question properly so mistake happened ..From next i will not repeat the mistake....
+Cloud computing preparation
+    ## Unit IV – AWS Fundamentals: Quick Revision Sheet
+
+| S.No. | Topic | One-Line Answer |
+|:---:|---|---|
+| 1 | AWS | Amazon cloud computing platform |
+| 2 | Region | Geographical area |
+| 3 | Availability Zone (AZ) | Isolated infrastructure within a Region |
+| 4 | Edge Location | Delivers cached content closer to users |
+| 5 | EC2 | Virtual computing server |
+| 6 | S3 | Object storage |
+| 7 | RDS | Relational database service |
+| 8 | Lambda | Serverless computing |
+| 9 | VPC | Virtual Private Cloud |
+| 10 | IAM | Identity and Access Management |
+| 11 | IAM User | Individual identity |
+| 12 | IAM Group | Collection of users |
+| 13 | IAM Role | Assumable identity |
+| 14 | IAM Policy | Defines permissions |
+| 15 | Authentication | Verifies identity |
+| 16 | Authorization | Determines permissions |
+| 17 | Least Privilege | Minimum required permissions |
+| 18 | MFA | Multiple verification factors |
+| 19 | Shared Responsibility Model | AWS and Customer share security responsibilities |
+| 20 | Security OF the Cloud | AWS responsibility |
+| 21 | Security IN the Cloud | Customer responsibility |
+| 22 | CloudTrail | Records API activity |
+| 23 | CloudWatch | Monitors AWS resources |
+| 24 | AWS Management Console | Browser-based Graphical User Interface (GUI) |
+| 25 | AWS CLI | Command-Line Interface |
+| 26 | AWS SDK | Software Development Kit for programming access to AWS |
+
