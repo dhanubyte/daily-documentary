@@ -91,6 +91,7 @@ I'm learning to become a **full stack developer**.
 | 71 | cloud computing, cpp preparation and expense tracking |
 | 72 | C++ Preparation and received monthly quest badge(matiks) |  
 | 73 | Cloud computing preparation |
+| 74 | cloud computing exam and podcast |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
