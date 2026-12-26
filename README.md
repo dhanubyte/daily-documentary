@@ -94,6 +94,7 @@ I'm learning to become a **full stack developer**.
 | 74 | cloud computing exam and podcast |
 | 75 | Podcast and Movie watching |
 | 76 | Journal page |
+| 77 | Reflect on 2026 achievements and goals for 2027 |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
