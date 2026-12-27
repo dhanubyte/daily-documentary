@@ -1,0 +1,83 @@
+Leetcode Problems
+  
+## Problem
+Given `timer` (seconds remaining on a traffic signal), return the signal state.
+
+| Condition        | Output      |
+|------------------|-------------|
+| `timer == 0`     | `"Green"`   |
+| `timer == 30`    | `"Orange"`  |
+| `30 < timer <= 90` | `"Red"`   |
+| anything else    | `"Invalid"` |
+
+## Approach
+Check each condition with `if / elif`, and return `"Invalid"` if none match.
+
+Solution:
+class Solution(object):
+    def trafficSignal(self, timer):
+        """
+        :type timer: int
+        :rtype: str
+        """
+        if timer == 0:
+            return "Green"
+        elif timer == 30:
+            return "Orange"
+        elif 30 < timer <= 90:
+            return "Red"
+        else:
+            return "Invalid"
+
+Pandas:
+
+## Problem
+Return the first 3 rows of the `employees` DataFrame.
+
+| Column      | Type   |
+|-------------|--------|
+| employee_id | int    |
+| name        | object |
+| department  | object |
+| salary      | int    |
+
+## Approach
+`DataFrame.head(n)` returns the first `n` rows, so use `head(3)`.
+Solution:
+import pandas as pd
+
+def selectFirstRows(employees: pd.DataFrame) -> pd.DataFrame:
+    return employees.head(3)
+
+Today I wrote my PEL exam, which tested skills like speaking, writing and listening. I had practised with ChatGPT, but in the exam hall the audio played very quickly,
+only for a moment, and I missed the answer. The voice and tone were very different from what I was used to, 
+so I could speak only a few correct sentences. I realised that I need to practise every day to improve my listening skills...
+🌱 My Self-Improvement Plan
+
+🧍 Personal Growth
+☐ Sleep and wake up at a fixed time
+☐ Move for 30 minutes daily
+☐ No phone for the first and last 30 minutes of the day
+
+💻 Student & Professional Growth
+☐ Solve 1 LeetCode problem daily and push it to GitHub
+☐ 15 minutes of English listening + 1 minute of speaking
+☐ Add one small project feature every week
+
+🧠 Mindset
+☐ Read 10 pages daily
+☐ Night journal: what went well, what didn't, what's next
+☐ Compare myself only with who I was last week
+
+⚖️ Decision Making
+☐ Write 2-3 options with pros and cons before big choices
+☐ Ask: "Will this matter in 1 year?"
+☐ Note why I decided and review it after a month
+
+🚀 First 2 Weeks: Start Here
+☐ Fixed sleep time
+☐ 1 coding problem daily
+☐ 3-line night journal
+
+🔥 My Rule
+Missing one day is okay. Never miss two in a row.
