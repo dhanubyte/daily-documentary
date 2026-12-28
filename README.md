@@ -96,6 +96,7 @@ I'm learning to become a **full stack developer**.
 | 76 | Journal page |
 | 77 | Reflect on 2026 achievements and goals for 2027 |
 | 78 | LeetCode problems and self-improvement plan |
+| 79 | LeetCode Badge and 2027 Bucket List |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
