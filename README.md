@@ -99,6 +99,7 @@ I'm learning to become a **full stack developer**.
 | 79 | LeetCode Badge and 2027 Bucket List |
 | 80 | personal reflection on C++ exam experience |
 | 81 | Reflection(2026) and LeetCode problems |
+| 82 | New Year reflections and goals |
 ## Goal
 Commit something real every day and build a deployed full stack project.
 Be the better version of you  from the yesterday.....
